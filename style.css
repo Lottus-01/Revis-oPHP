@@ -1,0 +1,19 @@
+body{
+    background-color: rgb(141, 133, 133);
+}
+
+form{
+    margin-top: 50%;
+}
+
+.btn{
+    width: 30%;
+    background-color: rgb(147, 132, 190);
+    color: black;
+    
+}
+
+.imgIndex{
+    margin-top: 50%;
+    width: 20%;
+}

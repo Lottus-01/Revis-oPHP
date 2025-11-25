@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="style.css">
+    <title>Login</title>
+</head>
+<body>
+    <div class="container">
+        <div class="row">
+            <img src="image/vih-boo.png" alt="" class="imgIndex">
+            <div class="col" >
+                <form action="insert_user.php" method="post">
+                    <!-- Principais requisitos: Action (aonde será enviado) e Method -->
+                    <!-- Linkar no banco de dados-->
+                    <div class="mb-3">
+                        <label name="nome" id="nome" for="exampleInputEmail1" class="form-label">Nome</label> <!-- name + id -->
+                        <input type="text" name="nome" class="form-control" id="exampleInputEmail1" aria-describedby="emailHelp" required> 
+                        <!--Principais requisitos: Nome/chave-->
+                        <div id="emailHelp" class="form-text"> </div>
+                    </div>
+                    <div class="mb-3">
+                        <label for="exampleInputPassword1" class="form-label">Email</label>
+                        <input type="text" name="email" class="form-control" id="exampleInputPassword1" required>
+                    </div>
+                    <div class="mb-3">
+                        <label for="exampleInputPassword1" class="form-label">Senha</label>
+                        <input type="password" name="password" class="form-control" id="exampleInputPassword1" required>
+                    </div>
+                    <a type="submit" class="btn btn-secondary" href="index_login.html" role="button">Voltar</a>
+                    <button type="submit" class="btn btn-secondary">Cadastrar</button>
+                    <!--Principais requisitos: Tem que ser tipo submit-->
+                </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
+
+<!-- php - action, method, name (form) 
+ array php - $_post['nome']-->
